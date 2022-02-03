@@ -1,18 +1,18 @@
 ## Session 1
 
-# What type of programming experience?
+### What type of programming experience?
 
 C#, JS, css and html
 
-# What have you done with microcontrollers, which ones have you used?
+### What have you done with microcontrollers, which ones have you used?
 
 I have not worked or used microcontrollers
 
-# Which single board computers do you know/have you used?
+### Which single board computers do you know/have you used?
 
 I have not used ones
 
-# Who is a maker of part of a community? What do you like, would you like about it? 
+### Who is a maker of part of a community? What do you like, would you like about it? 
 
 I 
 #What do you already know about IoT?
@@ -24,23 +24,23 @@ To learn more about IoT, and gain more knowlage
 
 ## Excercise 1 
 
-# What does the Internet of Things entail?
+### What does the Internet of Things entail?
 
 The internet of things, or IoT, is a system of interrelated computing devices, mechanical and digital machines, objects, animals or people that are provided with unique identifiers (UIDs) and the ability to transfer data over a network without requiring human-to-human or human-to-computer interaction.
 
-# 3 domains
+### 3 domains
 
 1.	Network- centric IoT 
 2.	Cloud-centric IoT
 3.	Data-centric IoT
 
-# 2 commonly used (data) protocols
+### 2 commonly used (data) protocols
 
 1.	Constrained Application Protocol (CoAP)
 2.	Message Queuing Telemetry Transport (MQTT)
 3.	
 
-# 2 typical devices
+### 2 typical devices
 
 1.	Smart TV
 2.	Smart speakers
@@ -48,7 +48,7 @@ The internet of things, or IoT, is a system of interrelated computing devices, m
 4.	Automotive
 5.	Smart home devices
 
-# What is the benefits of IoT?
+### What is the benefits of IoT?
 
 Makes shopping easier
 the IoT does things for you like smarter shopping, 
@@ -57,21 +57,21 @@ and cleaning at home.
 To communicate with others, technology does things for us, more sensors that they spread around the world, problem-solving, 
 you can have many connected devices in the same time, 20billion connected devices by 2025, only need one interface for company's managing different parts in the company instead of having a different interface to each sector, prediction before something goes wrong through sensors, helps customers to get information in beforehand to know when a delivery will arrive, can bring the ecosystem together.
 
-# What are the challenges?
+### What are the challenges?
 
 Implementing it to the society, getting people to use it.  Many required pieces like hardware, machines are slow, the cost is very high, don't find acceptance in the market, Communication between devices, very slow adaption in the hospitals, lack of security in the automotive field and airplanes, there are many things to think about when companies want to implement IoT that makes it harder for them to implement it, A lot of data in process and can’t store it in the cloud.
 
 ## Hardware
 
-# Why sep8266?
+### Why sep8266?
 
 Can use them in switchers to turn on and off the power. You can build many things like led, add sensors, its affordable, 
 
-# What is personally inspiring for you?
+### What is personally inspiring for you?
 
 The structure of the microcontrollers, and the many kinds of it. 
 
-# What is the connection to coffee?
+### What is the connection to coffee?
 
 Expresso light is the name of the module, the same price as a coffee
 
@@ -81,7 +81,7 @@ Expresso light is the name of the module, the same price as a coffee
 Got the link from Ulno, Clicked on the link from my MacBook and got the message:
 ![CH340Driver](/Desktop/Minor - IoT/CH340 DRIVER.png)
  
-# Appendix 1(Note message for the installment of CH340 Driver on MAC)
+### Appendix 1(Note message for the installment of CH340 Driver on MAC)
 
 Ulno told me that it's ok to install and did not have to install any drivers which seemed like a good sign as a mac user. This is good to know for the mac users that run through this problem, my recommendation is to read the "readme" pdf file that comes with care and follow the instructions from the manual. I now did something that did not need to be done, as I am usually in a hurry to get things done relatively quickly, but this is something I learned from for the future. I began installing the Arduino ide and for me, it took a bit of time because of my mac. It worked in the end after I had to restart my mac for the installment. I don't think the restart was nessasery for this, and only needed to install Arduino ide, which is what I did after the restart and it worked well and was on track with the group. Ulno explained the structure of demos di & mini and teach us the meaning of the 5v on the microcontroller, which was meant for the USB connection that required 5volts.
 
